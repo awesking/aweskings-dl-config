@@ -654,7 +654,7 @@ r_mapextents 5500 // Max map dimension for far clip (default 16384). Lower = soo
 //sc_screen_size_lod_scale_override 0.000001 // triangle sinner Force lowest LOD on everything (default -1). Biggest LOD FPS gain
 
 //comment these outs if you want the shop portrait/ hero select/ dialogue player/ will lose FPS if you decide to do this
-citadel_portrait_world_renderer_off 1 // Turn off shop portrait hero renderer (devonly, default false)
+citadel_portrait_world_renderer_off 0 // Turn off shop portrait hero renderer (devonly, default false)
 lb_enable_dynamic_lights 0 // Disable dynamic lights
 lb_enable_lights 0 // Disable ALL lights
 r_directlighting 0 // Disable direct lighting (cheat)
