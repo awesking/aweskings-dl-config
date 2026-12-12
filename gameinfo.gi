@@ -1057,6 +1057,9 @@ citadel_unit_status_healthbar_highlight_speed "100"
 // awesking
 cl_input_enable_raw_keyboard 1
 r_drawskybox false
+FogCachedShadowAtlasHeight 0
+FogCachedShadowAtlasWidth 0
+FogCachedShadowTileSize 0
 
 
 
