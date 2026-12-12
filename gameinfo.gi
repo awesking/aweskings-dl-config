@@ -1032,7 +1032,7 @@ r_texture_stream_throttle_amount 4 //(default 10) fewer streaming ops per frame,
 
 r_particle_gpu_implicit_lds_cache 1 //(default false) — caches implicit particle data in GPU LDS (on-chip), fewer VRAM round-trips per particle. Try it.
 
-r_animatable_mesh_shaders 1 //(default false, cheat) — animatable meshes via GPU shader path instead of CPU skinning. Experimental-sounding name, test in bot match, watch for deformed models.
+//r_animatable_mesh_shaders 1 //(default false, cheat) — animatable meshes via GPU shader path instead of CPU skinning. Experimental-sounding name, test in bot match, watch for deformed models.
 
 thread_pool_option 0 
 
@@ -1054,10 +1054,9 @@ citadel_melee_shake_amplitude 0
 
 citadel_unit_status_healthbar_highlight_speed "100"
 
-// MnK settings:
-m_rawinput 1
+// awesking
 cl_input_enable_raw_keyboard 1
-
+r_draw3dskybox false
 
 
 
