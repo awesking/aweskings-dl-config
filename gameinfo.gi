@@ -1057,10 +1057,109 @@ citadel_unit_status_healthbar_highlight_speed "100"
 // awesking
 cl_input_enable_raw_keyboard 1
 r_drawskybox false
-FogCachedShadowAtlasHeight 0
-FogCachedShadowAtlasWidth 0
-FogCachedShadowTileSize 0
 
+// perf
+gpu_level 0
+cpu_level 0
+spec_replay_cache_ragdolls 0
+mat_queue_mode 2
+func_break_max_pieces 0
+r_drawparticles 1
+r_drawtracers_firstperson 0
+r_dynamic 0
+r_shadows 0
+r_3dsky 0
+mat_disable_bloom 1
+r_grass_quality 0
+cl_disable_ragdolls 1
+r_threaded_particles 1
+r_low_latency 2
+mat_disable_dof 1
+mat_motion_blur_enabled 0
+mat_vsync 0
+r_drawskybox false
+
+// personal qol stf
+engine_no_focus_sleep 0
+fps_max 0
+fps_max_ui 144
+fov_desired 110
+r_fullscreen_gamma 2.5
+cl_cursor_scale 0.293
+
+//mouse stf
+m_customaccel 0
+m_customaccel_exponent 1.05
+m_customaccel_max 0
+m_customaccel_scale 0.04
+m_mouseaccel1 0
+m_mouseaccel2 0
+in_forceuser 0
+engine_accurate_input processing_delta_time true
+engine_low_latency_sleep_after_client_tick true
+
+//some game personal choices
+cl_ragdoll_limit 1
+violence_ablood 1
+violence_agibs 1
+violence_hblood 1
+violence_hgibs 1
+citadel_camera_wobble_disable 1
+citadel_camera_hero_fov 110
+citadel_camera_use_vmdl_flatten_vertical true
+cl_input_enable_raw_keyboard 1
+citadel_hint_system_disable true
+citadel_unit_status_new true
+citadel_camera_fade_viewed_entity_opacity 1
+citadel_camera_fade_viewed_near_opacity 1
+citadel_camera_fade_other_near_opacity 1
+citadel_portrait_world_renderer_off false
+r_aspectratio 2.7
+citadel_hud_objective_health_debug_show_midboss true
+
+//network
+cl_updaterate 20
+rate 1000000
+cl_interp_ratio 0
+cl_lagcompensation true
+cl_interp 0.015625
+cl_interp_parallel true
+cl_tickpacket_desired_queuelength 0
+cl_tickpacket_recvmargin_desired 5
+cl_clock_buffer_ticks 1
+cl_smoothtime 0.01
+cq_buffer_bloat_msecs_max "60"
+
+//logging perms
+sv_log_onefile "0"s
+sv_logbans "0"
+sv_logecho "0"
+sv_logfile "0"
+sv_logflush "0"
+sv_logsdir "off"
+sv_stats "false"
+tv_extended_logging "0"
+sv_rcon_log "0"
+stats_collect_gpu "false"
+
+//outlines stf!!!
+r_citadel_npr_outlines true
+r_citadel_npr_outlines_max_dist 1000
+citadel_player_outline_enemies true
+citadel_trooper_outline_enabled true
+citadel_trooper_glow_disabled false
+r_citadel_selection_outline2_alpha 1
+citadel_trooper_friendly_glow_disabled false
+r_citadel_npr_force_solid_outline true
+r_citadel_selection_outline2_width 10
+r_citadel_selection_outline2_offset 2
+
+// Deadlock: Memory, UI & Worker Threads}
+v8_maximum_heap_size_mb "1024"
+panorama_comp_layer_lru_lifetime "4"
+panorama_render_target_cache_max_size "134217728"
+cl_batch_entity_list_ops_during_latch "true"
+tv_parallel_restore "1"
 
 
 
@@ -1068,7 +1167,7 @@ FogCachedShadowTileSize 0
  
         "rate"
         {
-            "min"       "98304"
+            "min"       "133120"
             "default"   "786432"
             "max"       "1000000"
         }
