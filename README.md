@@ -2,9 +2,11 @@
 
 <img src=".banner/addisonrae.png" alt="aweskings-dl-config" width="500">
 
-</div>
-
 # aweskxng's deadlock config.
+
+[game cfg!](.awks-config/gameinfo.gi) · [support sqooky](https://ko-fi.com/sqooky) · [Optimizationlock](https://github.com/Sqooky/OptimizationLock) · [License](LICENSE)
+
+</div>
 
 A custom `gameinfo.gi` for Deadlock, with an optional auto-updater after updates to maintain consistent configs.
 
