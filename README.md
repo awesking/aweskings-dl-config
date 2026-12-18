@@ -1,8 +1,9 @@
 <div align="center">
 
-<img src=".banner/addisonrae.png" alt="aweskings-dl-config" width="100%">
+<img src=".banner/addisonrae.png" alt="aweskings-dl-config" width="600">
 
 </div>
+
 # aweskxng's deadlock config.
 
 A custom `gameinfo.gi` for Deadlock, with an optional auto-updater after updates to maintain consistent configs.
