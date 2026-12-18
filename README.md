@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src=".banner/addisonrae.png" alt="aweskings-dl-config" width="600">
+<img src=".banner/addisonrae.png" alt="aweskings-dl-config" width="300">
 
 </div>
 
