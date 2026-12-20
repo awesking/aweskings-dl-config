@@ -639,15 +639,15 @@
 //I spent too much time since early 2025 to give you the best possible fps without killing visual completely. if you want the lowest possible graphic, use EXTREME_LOW 
  
 //Stuff that matters to preference:
-r_aspectratio 2.6 // FOV: 1.33=70fov | 1.56=75fov | 1.75=80fov | 2.0=85fov | 2.15=90fov | 2.49=100fov | 3.0=110fov | 3.5=120fov
+r_aspectratio 2.8 // FOV: 1.33=70fov | 1.56=75fov | 1.75=80fov | 2.0=85fov | 2.15=90fov | 2.49=100fov | 3.0=110fov | 3.5=120fov
 
 //Damage number disappearing too fast, comment these out
 citadel_damage_text_lifetime 0.01 // Damage numbers vanish instantly (default 1.5)
 citadel_damage_text_lifetime_new 0.1 // Accumulated damage numbers 0.1s (default 1.5)
 
 // VIEW DISTANCE & POP-IN  (trade FPS vs visible popping)
-r_propsmaxdist 600 // Max prop draw distance (default 1200). Controls how far you see props
-r_size_cull_threshold 1.7 // remove obj/boxes/candles on the ground/trooper hp/etc far away (default 0.8), I play just fine on 1.75 so don't exceed 1.75, if you have problem with soul orb not showing at your prefered distance, lower the number.
+r_propsmaxdist 650 // Max prop draw distance (default 1200). Controls how far you see props
+r_size_cull_threshold 1.6 // remove obj/boxes/candles on the ground/trooper hp/etc far away (default 0.8), I play just fine on 1.75 so don't exceed 1.75, if you have problem with soul orb not showing at your prefered distance, lower the number.
 r_size_cull_threshold_shadow 1.0 // More aggressive shadow cull (default 0.2)
 r_farz 5500 // Far clipping plane override (default -1 = map-controlled, then this). Lower = more FPS + more popping. Vindicta players: try 5000-7000
 r_mapextents 5500 // Max map dimension for far clip (default 16384). Lower = sooner far-clip + popping. Raise if buildings pop
@@ -854,7 +854,7 @@ r_citadel_disable_particle_lights 1
 cl_disable_ragdolls 1 // Completely disable ragdolls (cheat, default false)
 cl_ragdoll_default_scale 0 // Scale ragdoll to 0 (devonly, default 1)
 cl_ragdoll_limit 0 // No client ragdolls (default 20). Dead units vanish instantly
-//g_ragdoll_maxcount 0 // Max ragdoll count 0 (default 5, devonly sv/cl/rep)
+g_ragdoll_maxcount 0 // Max ragdoll count 0 (default 5, devonly sv/cl/rep)
 g_ragdoll_important_maxcount 0 // No important ragdolls (default 2, devonly sv/cl/rep)
 
 cl_retire_low_priority_lights 1 // Replace low-priority dlights with high-priority ones (default false)
@@ -876,7 +876,7 @@ r_texturefilteringquality 0 // Bilinear filtering (cheapest)
 //r_texture_pool_size 800 // Halve texture pool (default 1600 MB)
 //r_max_texture_pool_size 800 // Match cap
 r_citadel_fsr_enable_mip_bias 0 // Disable FSR mip bias (avoids sharper mip loading, default true)
-// r_texture_eager_eviction 1 // Eagerly evict unused textures (lower VRAM). Uncomment to enable
+r_texture_eager_eviction 1 // Eagerly evict unused textures (lower VRAM). Uncomment to enable
 v8_maximum_heap_size_mb 1024 //  
 vulkan_batch_size 1000 // Larger Vulkan draw-call batches, fewer CPU submissions (devonly, default 500)
 
@@ -1034,7 +1034,7 @@ r_particle_gpu_implicit_lds_cache 1 //(default false) — caches implicit partic
 
 //r_animatable_mesh_shaders 1 //(default false, cheat) — animatable meshes via GPU shader path instead of CPU skinning. Experimental-sounding name, test in bot match, watch for deformed models.
 
-thread_pool_option 0 
+thread_pool_option 4 // suggested in sqooky's cfg 
 
 citadel_melee_shake_duration 0
 
@@ -1056,28 +1056,15 @@ citadel_unit_status_healthbar_highlight_speed "100"
 
 // awesking
 cl_input_enable_raw_keyboard 1
-r_drawskybox false
 
 // perf
-gpu_level 0
-cpu_level 0
-spec_replay_cache_ragdolls 0
-mat_queue_mode 2
-func_break_max_pieces 0
-r_drawparticles 1
-r_drawtracers_firstperson 0
-r_dynamic 0
-r_shadows 0
-r_3dsky 0
 mat_disable_bloom 1
-r_grass_quality 0
 cl_disable_ragdolls 1
 r_threaded_particles 1
 r_low_latency 2
 mat_disable_dof 1
 mat_motion_blur_enabled 0
 mat_vsync 0
-r_drawskybox false
 
 // personal qol stf
 engine_no_focus_sleep 0
@@ -1154,7 +1141,7 @@ r_citadel_npr_force_solid_outline true
 r_citadel_selection_outline2_width 10
 r_citadel_selection_outline2_offset 2
 
-// Deadlock: Memory, UI & Worker Threads}
+// chi idk
 v8_maximum_heap_size_mb "1024"
 panorama_comp_layer_lru_lifetime "4"
 panorama_render_target_cache_max_size "134217728"
