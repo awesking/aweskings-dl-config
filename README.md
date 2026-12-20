@@ -10,9 +10,8 @@
 
 A custom `gameinfo.gi` for Deadlock, with an optional auto-updater after updates to maintain consistent configs.
 
-A forked config based on [OptimizationLock](https://github.com/Sqooky/OptimizationLock) by **Sqooky** and config by: **Kaizuchaneru**. Modified by awesking (me!). Licensed under GPLv3, see [LICENSE](LICENSE).
+A forked config based on [OptimizationLock](https://github.com/Sqooky/OptimizationLock) by **Sqooky** and config by: **Kaizuchaneru**. Modified by awesking (me!).
 ### Support [Sqooky](https://ko-fi.com/sqooky)! They're amazing <3 
-> Not affiliated with Valve. Use at your own risk. Back up your original `gameinfo.gi` before changing anything. 
 # Manual installation: Windows & Linux
 
 1. Back up your current `gameinfo.gi`.
@@ -21,8 +20,8 @@ A forked config based on [OptimizationLock](https://github.com/Sqooky/Optimizati
    - **Linux:** `~/.local/share/Steam/steamapps/common/Deadlock/game/citadel/gameinfo.gi`
 3. Restart Deadlock.
 
-## Credits and license
-- Modified by awesking.
+# Credits
 - Valve, please don't sue me xx
 - Original config: [Optimizationlock/tree/main/kaizuchanerus minimum spec](https://github.com/Sqooky/Sqooky-configs-or-Optimizationlock/tree/main/kaizuchanerus%20minimum%20spec)
+.
 > Want to restore original game config? Use [`OptimizationLock/`](https://github.com/Sqooky/Sqooky-configs-or-Optimizationlock/blob/main/clean%20gameinfo.gi/gameinfo.gi)'s clean config available.
