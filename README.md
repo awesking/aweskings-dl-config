@@ -4,7 +4,7 @@
 
 # awesking's deadlock config.
 
-[game cfg!](.awks-config/gameinfo.gi) ★ [support sqooky <3](https://ko-fi.com/sqooky) ★ [support kaizuchaneru!](https://www.twitch.tv/kaizuchaneru/) ★ [Optimizationlock](https://github.com/Sqooky/OptimizationLock) ★ [License](LICENSE) 
+[game cfg!](.awks-config/gameinfo.gi) ★ [support sqooky <3](https://ko-fi.com/sqooky) ★ [support kaizuchaneru!](https://www.twitch.tv/kaizuchaneru/) ★ [License](LICENSE) 
 
 </div>
 
