@@ -16,8 +16,10 @@ A forked config based on [`OptimizationLock/`](https://github.com/Sqooky/Optimiz
 
 1. Back up your current `gameinfo.gi`.
 2. Download **`gameinfo.gi`** from this repo and copy it over the game's file:
+   
    - **Windows:** *`C:\Program Files (x86)\Steam\steamapps\common\Deadlock\game\citadel\gameinfo.gi`*
    - **Linux:** *`~/.local/share/Steam/steamapps/common/Deadlock/game/citadel/gameinfo.gi`*
+
 3. Restart Deadlock.
 
 # Credits
