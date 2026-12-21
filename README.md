@@ -10,7 +10,7 @@
 
 A custom `gameinfo.gi` for Deadlock, with an optional auto-updater after updates to maintain consistent configs.
 
-A forked config based on [OptimizationLock](https://github.com/Sqooky/OptimizationLock) by **Sqooky** and config by: **Kaizuchaneru**. Modified by awesking (me!).
+A forked config based on [`OptimizationLock/`](https://github.com/Sqooky/OptimizationLock) by **Sqooky** and config by: **Kaizuchaneru**. Modified by awesking (me!).
 ### Support [Sqooky](https://ko-fi.com/sqooky)! They're amazing <3 
 # Manual installation: Windows & Linux
 
