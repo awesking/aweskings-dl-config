@@ -1058,53 +1058,53 @@ citadel_unit_status_healthbar_highlight_speed "100"
 cl_input_enable_raw_keyboard 1
 
 // perf
-mat_disable_bloom 1
-cl_disable_ragdolls 1
-r_threaded_particles 1
-r_low_latency 2
-mat_disable_dof 1
-mat_motion_blur_enabled 0
-mat_vsync 0
+mat_disable_bloom 1 // turn off bloom
+cl_disable_ragdolls 1 // turn off ragdolls: makes doorman ult weird, set to -1 if you want xx!
+r_threaded_particles 1 // experiemental: threaded particles
+r_low_latency 2 // reflex low lat + boost
+mat_disable_dof 1 // idfk???
+mat_motion_blur_enabled 0 // turn off motion blur if there is anything
+mat_vsync 0 // turn off vsync
 
 // personal qol stf
-engine_no_focus_sleep 0
-fps_max 0
-fps_max_ui 144
-fov_desired 110
-r_fullscreen_gamma 2.5
-cl_cursor_scale 0.293
+engine_no_focus_sleep 0 // easier alt-tabbing
+fps_max 0 // no fps limit
+fov_desired 110 // fov idk if it works
+r_fullscreen_gamma 2.5 // fullscreen gamma but I use borderless...
+cl_cursor_scale 0.293 //smaller cursor :3
+citadel_crosshair_hit_marker_duration 0.000000
 
 //mouse stf
-m_customaccel 0
+m_customaccel 0 // no accel
 m_customaccel_exponent 1.05
-m_customaccel_max 0
+m_customaccel_max 0 // full turn off?
 m_customaccel_scale 0.04
-m_mouseaccel1 0
-m_mouseaccel2 0
+m_mouseaccel1 0 // yk
+m_mouseaccel2 0 // yk
 in_forceuser 0
 engine_accurate_input processing_delta_time true
-engine_low_latency_sleep_after_client_tick true
+engine_low_latency_sleep_after_client_tick true // better client latency
 
 //some game personal choices
-cl_ragdoll_limit 1
-violence_ablood 1
+cl_ragdoll_limit 1 // turn ragdolls to 1 helps render
+violence_ablood 1 // anything below fixed drifter/mina blood from being purple to red!
 violence_agibs 1
 violence_hblood 1
 violence_hgibs 1
-citadel_camera_wobble_disable 1
+citadel_camera_wobble_disable 1 // ???
 citadel_camera_hero_fov 110
-citadel_camera_use_vmdl_flatten_vertical true
+citadel_camera_use_vmdl_flatten_vertical true // fix rem/rat king aiming
 cl_input_enable_raw_keyboard 1
-citadel_hint_system_disable true
+citadel_hint_system_disable true // idk if this works
 citadel_unit_status_new true
-citadel_camera_fade_viewed_entity_opacity 1
-citadel_camera_fade_viewed_near_opacity 1
-citadel_camera_fade_other_near_opacity 1
+citadel_camera_fade_viewed_entity_opacity 1 // turn off near character fade
+citadel_camera_fade_viewed_near_opacity 1 // ^^
+citadel_camera_fade_other_near_opacity 1 // ^^
 citadel_portrait_world_renderer_off false
-r_aspectratio 2.7
+r_aspectratio 2.7 // higher fov
 citadel_hud_objective_health_debug_show_midboss true
 
-//network
+//network; idk
 cl_updaterate 20
 rate 1000000
 cl_interp_ratio 0
@@ -1117,7 +1117,7 @@ cl_clock_buffer_ticks 1
 cl_smoothtime 0.01
 cq_buffer_bloat_msecs_max "60"
 
-//logging perms
+//logging perms; can be buggy
 sv_log_onefile "0"s
 sv_logbans "0"
 sv_logecho "0"
