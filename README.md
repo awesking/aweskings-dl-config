@@ -22,10 +22,6 @@ A forked config based on [`OptimizationLock/`](https://github.com/Sqooky/Optimiz
 
 3. Restart Deadlock.
 
-## One Line InstallL Linux
-
-**`curl -fsSL https://raw.githubusercontent.com/awesking/aweskings-dl-config/main/install.sh | sh`**
-
 # Credits
 - Valve, please don't sue me xx
 - Original config: [`Optimizationlock/tree/main/kaizuchanerus minimum spec/`](https://github.com/Sqooky/Sqooky-configs-or-Optimizationlock/tree/main/kaizuchanerus%20minimum%20spec)
