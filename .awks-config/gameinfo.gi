@@ -1082,7 +1082,7 @@ m_customaccel_scale 0.04
 m_mouseaccel1 0 // yk
 m_mouseaccel2 0 // yk
 in_forceuser 0
-engine_accurate_input processing_delta_time true
+engine_accurate_input_processing_delta_time true
 engine_low_latency_sleep_after_client_tick true // better client latency
 
 //some game personal choices
@@ -1094,7 +1094,6 @@ violence_hgibs 1
 citadel_camera_wobble_disable 1 // ???
 citadel_camera_hero_fov 110
 citadel_camera_use_vmdl_flatten_vertical true // fix rem/rat king aiming
-cl_input_enable_raw_keyboard 1
 citadel_hint_system_disable true // idk if this works
 citadel_unit_status_new true
 citadel_camera_fade_viewed_entity_opacity 1 // turn off near character fade
@@ -1118,7 +1117,7 @@ cl_smoothtime 0.01
 cq_buffer_bloat_msecs_max "60"
 
 //logging perms; can be buggy
-sv_log_onefile "0"s
+sv_log_onefile "0"
 sv_logbans "0"
 sv_logecho "0"
 sv_logfile "0"
