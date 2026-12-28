@@ -308,7 +308,7 @@ GameInfo
         UseAnalyticGrid               "0"
         SupportsDisplacementMapping   "0"
         SteamAudioEnabled             "1"
-        LatticeDeformerEnabled        "1"
+        LatticeDeformerEnabled        "0"
         ShadowAtlasWidth              "16384"
         ShadowAtlasHeight             "16384"
         TimeSlicedShadowMapRendering  "1"
