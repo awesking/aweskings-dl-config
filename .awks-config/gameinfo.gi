@@ -1248,6 +1248,7 @@ r_low_latency 2 // reflex low lat + boost
 mat_disable_dof 1 // idfk???
 mat_motion_blur_enabled 0 // turn off motion blur if there is anything
 mat_vsync 0 // turn off vsync
+r_animatable_mesh_shaders 0
 
 // personal qol stf
 engine_no_focus_sleep 0 // easier alt-tabbing
