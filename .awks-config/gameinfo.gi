@@ -735,6 +735,7 @@ GameInfo
         r_texture_budget_update_period "0.5" // default: "0.1" | Time (in seconds) between updating texture memory budget.
         r_texture_stream_mip_bias      "3"   // default: "1"   | Worth adjusting, practically how good your textures will look. If sinners lights are not closing properly lower the value
         r_texturefilteringquality      "0"   //                | Texture filtering, has very low fps impact. 0: Bilinear, 1: Trilinear, 2: Aniso 2x, 3: Aniso 4x, 4: Aniso 8x, 5: Aniso 16x
+        r_texture_eager_eviction       "1"   // default: "0"   | Helps with Lower VRAM and evicts textures better
 
         // ================ IMPORTANT ================
         thread_pool_option "4" // default: "-1" | If I understand correctly, this should be how threads are handled relative to the game, but there isn't a clear indication of what changing it even does. For now I have it at -1 which is the default, but your mileage may vary.
