@@ -13,6 +13,7 @@
 //         \)&|
 // OptimizationLock Maxfps Version Ver.2.1 by Sqooky with help from others <3
 // ======================= remi edits (24.12.2026) ======================= \\
+// MY CUSTOM CONFIG - DO NOT REPLACE
 // Base ("original" below) = unmodified Sqooky "OptimizationLock Maxfps Version Ver.2.1"
 // This file = original + remi's changes. Everything changed vs the
 // original is tagged [remi] inline and listed here. Compiled for remi.
